@@ -20,7 +20,7 @@ BaesinZer 프로젝트는 개발 서버 구동을 위해 아래의 환경이 필
 ## 프로젝트 복사
 
 ```
-git clone https://github.com/U-Zo/project-w.git
+git clone https://github.com/U-Zo/baesinzer.git
 ```
 
 ## Database 준비
